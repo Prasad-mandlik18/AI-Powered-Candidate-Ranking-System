@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large data files
+data/candidates.jsonl
+data/candidate_texts.csv
+data/candidate_embeddings.npy
+data/candidate_index.faiss
+
+# Generated output
+output/
+
+# Python cache
+__pycache__/
+*.pyc
